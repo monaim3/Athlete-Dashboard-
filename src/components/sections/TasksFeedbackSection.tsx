@@ -103,7 +103,7 @@ export default function TasksFeedbackSection() {
   }
 
   return (
-    <div className="ml-[120px] mt-8 flex gap-6">
+    <div className="ml-[120px] mt-8 flex gap-6 w-[1220px]">
       {/* Today's Tasks Section */}
       <div className="w-[750px]">
         {/* Header */}
