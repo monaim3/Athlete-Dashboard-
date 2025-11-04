@@ -64,7 +64,7 @@ export default function ContentSections() {
   ]
 
   return (
-    <div className="ml-[100px] mt-8 flex gap-6">
+    <div className="ml-[100px] mt-8 flex gap-6 w-[1220px]">
       {/* Continue Where You Left off Section */}
       <div className="w-[750px]">
         {/* Header */}
@@ -162,7 +162,7 @@ export default function ContentSections() {
               }`}
             >
               {/* Icon */}
-              <div className={`relative w-6 h-6 p-6 rounded-full ${activity.iconBg} ${activity.iconColor} rounded-lg flex items-center justify-center flex-shrink-0 text-[18px] font-bold`}>
+              <div className={`relative w-6 h-6  rounded-full ${activity.iconBg} ${activity.iconColor} rounded-lg flex items-center justify-center flex-shrink-0  font-bold`}>
                 <Image
                   src={activity.image}
                   alt={activity.coach }
