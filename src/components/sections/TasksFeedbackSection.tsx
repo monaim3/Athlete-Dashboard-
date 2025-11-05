@@ -8,10 +8,10 @@ export default function TasksFeedbackSection() {
   const weekDays = [
     { day: 'Sun', date: '3/21' },
     { day: 'Mon', date: '3/22' },
-    { day: 'Tue', date: '3/23' },
-    { day: 'Wed', date: '3/24' },
-    { day: 'Thu', date: '3/25', highlighted: true },
-    { day: 'Fri', date: '3/26', highlighted: true },
+    { day: 'Tue', date: '3/23',highlighted: true },
+    { day: 'Wed', date: '3/24',highlighted: true  },
+    { day: 'Thu', date: '3/25',  },
+    { day: 'Fri', date: '3/26', },
     { day: 'Sat', date: '3/27' },
   ]
 
@@ -115,7 +115,7 @@ export default function TasksFeedbackSection() {
         </div>
 
         {/* Week Calendar */}
-        <div className="bg-white rounded-2xl p-6 mb-6 shadow-sm">
+        <div className="backdrop-blur-md bg-white/20 border border-white/30 rounded-2xl p-6 mb-6 shadow-sm">
           <div className="grid grid-cols-7 gap-3">
             {weekDays.map((day, index) => (
               <div
@@ -145,7 +145,7 @@ export default function TasksFeedbackSection() {
           {tasks.map((task, index) => (
             <div
               key={index}
-              className="bg-white rounded-2xl p-5 shadow-sm hover:shadow-md transition-shadow"
+              className="rounded-2xl p-5 shadow-sm hover:shadow-md transition-shadow backdrop-blur-md bg-white/20 border border-white/30"
             >
               <div className="flex items-center justify-between">
                 {/* Left Side */}
@@ -232,7 +232,7 @@ export default function TasksFeedbackSection() {
           {feedbacks.map((feedback, index) => (
             <div
               key={index}
-              className="bg-white rounded-2xl p-5 shadow-sm hover:shadow-md transition-shadow"
+              className="backdrop-blur-md bg-white/20 border border-white/30  rounded-2xl p-5 shadow-sm hover:shadow-md transition-shadow"
             >
               {/* Header */}
               <div className="flex items-start justify-between mb-3">

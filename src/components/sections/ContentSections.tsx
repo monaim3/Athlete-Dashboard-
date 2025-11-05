@@ -132,9 +132,9 @@ export default function ContentSections() {
       </div>
 
       {/* Recent Activity Section */}
-      <div className="flex-1">
+      <div className="flex-1 border border-white rounded-2xl p-2 shadow-sm  transition-shadow">
         {/* Header */}
-        <div className="flex items-center justify-between mb-6">
+        <div className="flex items-center justify-between mb-6 ">
           <div className="flex items-center gap-2">
             <h2 className="text-[20px] font-bold text-gray-900">Recent Activity</h2>
             <span className="flex items-center gap-1.5 px-2.5 py-1 bg-red-50 text-red-600 text-[11px] font-bold rounded-full">
@@ -153,7 +153,7 @@ export default function ContentSections() {
         </div>
 
         {/* Activity List - Transparent Background */}
-        <div className="space-y-4">
+        <div className="space-y-4 ">
           {recentActivities.map((activity, index) => (
             <div
               key={index}
